@@ -1,0 +1,30 @@
+{
+  "default_window_days": 60,
+  "timezone": "Asia/Singapore",
+  "sources": [
+    {
+      "id": "sso",
+      "name": "Singapore Symphony Orchestra",
+      "short_name": "SSO",
+      "type": "ical",
+      "url": "https://www.sso.org.sg/api/ics",
+      "homepage": "https://www.sso.org.sg/whats-on",
+      "color": "#9b2226"
+    },
+    {
+      "id": "parkrun",
+      "name": "parkrun Singapore",
+      "short_name": "parkrun",
+      "type": "weekly",
+      "title": "parkrun Singapore — Free 5k",
+      "weekday": "saturday",
+      "start_time": "07:30",
+      "duration_minutes": 60,
+      "occurrences": 1,
+      "location": "East Coast Park, West Coast Park, Bishan, Bedok Reservoir, Bay East Garden, Jurong Lake Gardens",
+      "homepage": "https://www.parkrun.sg/",
+      "description": "Free weekly 5k community run, jog, or walk every Saturday at 7:30am.\n\nLocations:\n• East Coast Park (parkrun.sg/eastcoastpark)\n• West Coast Park (parkrun.sg/westcoastpark)\n• Bishan-Ang Mo Kio Park (parkrun.sg/bishan)\n• Bedok Reservoir Park (parkrun.sg/bedokreservoir)\n• Bay East Garden (parkrun.sg/bayeastgarden)\n• Jurong Lake Gardens (parkrun.sg/juronglakegardens)\n\nCheck parkrun.sg/cancellations before heading out.",
+      "color": "#111111"
+    }
+  ]
+}

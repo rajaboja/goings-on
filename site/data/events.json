@@ -1,0 +1,111 @@
+{
+  "last_updated": "2026-12-21T02:18:38.210497+08:00",
+  "timezone": "Asia/Singapore",
+  "window_days": 60,
+  "sources": [
+    {
+      "id": "sso",
+      "name": "Singapore Symphony Orchestra",
+      "short_name": "SSO",
+      "homepage": "https://www.sso.org.sg/whats-on",
+      "color": "#9b2226",
+      "status": "ok",
+      "event_count": 5
+    },
+    {
+      "id": "parkrun",
+      "name": "parkrun Singapore",
+      "short_name": "parkrun",
+      "homepage": "https://www.parkrun.sg/",
+      "color": "#111111",
+      "status": "ok",
+      "event_count": 1
+    }
+  ],
+  "events": [
+    {
+      "id": "parkrun-cc568dc81276",
+      "title": "parkrun Singapore — Free 5k",
+      "start": "2026-12-26T07:30:00+08:00",
+      "end": "2026-12-26T08:30:00+08:00",
+      "all_day": false,
+      "location": "East Coast Park, West Coast Park, Bishan, Bedok Reservoir, Bay East Garden, Jurong Lake Gardens",
+      "description": "Free weekly 5k community run, jog, or walk every Saturday at 7:30am.\n\nLocations:\n• East Coast Park (parkrun.sg/eastcoastpark)\n• West Coast Park (parkrun.sg/westcoastpark)\n• Bishan-Ang Mo Kio Park (parkrun.sg/bishan)\n• Bedok Reservoir Park (parkrun.sg/bedokreservoir)\n• Bay East Garden (parkrun.sg/bayeastgarden)\n• Jurong Lake Gardens (parkrun.sg/juronglakegardens)\n\nCheck parkrun.sg/cancellations before heading out.",
+      "url": "https://www.parkrun.sg/",
+      "source_id": "parkrun",
+      "source_name": "parkrun Singapore",
+      "source_short_name": "parkrun",
+      "color": "#111111"
+    },
+    {
+      "id": "sso-f34ddab590f9",
+      "title": "Hannu Lintu & Inmo Yang – Sibelius Violin Concerto",
+      "start": "2027-01-08T19:30:00+08:00",
+      "end": "2027-01-08T21:30:00+08:00",
+      "all_day": false,
+      "location": "Esplanade Concert Hall",
+      "description": "Take wing with Lera Auerbach’s shimmering vision of Icarus, be buffeted by the turbulence of Tchaikovsky’s Romeo and Juliet, and ascend into the radiant brilliance of Scriabin’s Le Poème de l'extase in this soaring programme conducted by Music Director Hannu Lintu. Let Sibelius’s Violin Concerto carry you to even loftier heights with South Korean virtuoso Inmo Yang, First Prize winner at both the 2015 Paganini Competition and the 2022 Jean Sibelius Violin Competition.",
+      "url": "https://www.sso.org.sg/whats-on/hannu-lintu-inmo-yang-sibelius-violin-concerto",
+      "source_id": "sso",
+      "source_name": "Singapore Symphony Orchestra",
+      "source_short_name": "SSO",
+      "color": "#9b2226"
+    },
+    {
+      "id": "sso-818fa6f662d0",
+      "title": "Hannu Lintu & Inmo Yang – Sibelius Violin Concerto",
+      "start": "2027-01-09T19:30:00+08:00",
+      "end": "2027-01-09T21:30:00+08:00",
+      "all_day": false,
+      "location": "Esplanade Concert Hall",
+      "description": "Take wing with Lera Auerbach’s shimmering vision of Icarus, be buffeted by the turbulence of Tchaikovsky’s Romeo and Juliet, and ascend into the radiant brilliance of Scriabin’s Le Poème de l'extase in this soaring programme conducted by Music Director Hannu Lintu. Let Sibelius’s Violin Concerto carry you to even loftier heights with South Korean virtuoso Inmo Yang, First Prize winner at both the 2015 Paganini Competition and the 2022 Jean Sibelius Violin Competition.",
+      "url": "https://www.sso.org.sg/whats-on/hannu-lintu-inmo-yang-sibelius-violin-concerto",
+      "source_id": "sso",
+      "source_name": "Singapore Symphony Orchestra",
+      "source_short_name": "SSO",
+      "color": "#9b2226"
+    },
+    {
+      "id": "sso-bbf6303b1bc0",
+      "title": "Haochen Zhang & Hannu Lintu – Prokofiev Piano Concerto 2",
+      "start": "2027-01-15T19:30:00+08:00",
+      "end": "2027-01-15T21:30:00+08:00",
+      "all_day": false,
+      "location": "Esplanade Concert Hall",
+      "description": "Slonimsky’s Earbox, an imaginatively titled burst of colours, shapes and sounds takes its cue from Stravinsky’s Song of the Nightingale, both works paired tonight in celebration of the remarkable American composer John Adams’s 80th birthday. \n\nEqually kaleidoscopic is South Korean composer Donghoon Shin’s Upon His Ghostly Solitude, a 2023 orchestra showpiece, inspired by W. B. Yeats’s devastating war-tone poem Nineteen Hundred and Nineteen. Rounding out this exhilarating programme, the superlatively acclaimed Chinese pianist Haochen Zhang tackles Prokofiev’s fearsomely demanding Second Piano Concerto in partnership with our Music Director Hannu Lintu.",
+      "url": "https://www.sso.org.sg/whats-on/haochen-zhang-hannu-lintu-prokofiev-piano-concerto-2",
+      "source_id": "sso",
+      "source_name": "Singapore Symphony Orchestra",
+      "source_short_name": "SSO",
+      "color": "#9b2226"
+    },
+    {
+      "id": "sso-26847f03b169",
+      "title": "Lan Shui conducts Stravinsky, Schoenberg and Mozart",
+      "start": "2027-01-22T19:30:00+08:00",
+      "end": "2027-01-22T21:10:00+08:00",
+      "all_day": false,
+      "location": "Esplanade Recital Studio",
+      "description": "Stravinsky’s Dumbarton Oaks is a neoclassical work for chamber ensemble brimming with his signature wit and modelled after the architectural finesse of the Brandenburg Concertos, while Schoenberg’s Chamber Symphony of 1906 is a richly scored condensation of the classical symphonic form for just 15 instruments. Led by SSO Conductor Laureate Lan Shui, musicians of the Singapore Symphony Orchestra assemble for these compact masterworks as well as Mozart’s lively Prague Symphony.",
+      "url": "https://www.sso.org.sg/whats-on/lan-shui-stravinsky-schoenberg-mozart",
+      "source_id": "sso",
+      "source_name": "Singapore Symphony Orchestra",
+      "source_short_name": "SSO",
+      "color": "#9b2226"
+    },
+    {
+      "id": "sso-11fc4bca1a96",
+      "title": "Lan Shui & Liao Chang Yong – Songs of a Wayfarer",
+      "start": "2027-01-29T19:30:00+08:00",
+      "end": "2027-01-29T21:15:00+08:00",
+      "all_day": false,
+      "location": "Esplanade Concert Hall",
+      "description": "The Singapore Symphony proudly presents our Conductor Laureate Lan Shui, returning to the podium of the Esplanade Concert Hall for this homecoming concert. Joining him is Liao Chang Yong, widely regarded as China’s finest baritone, in Mahler’s Songs of a Wayfarer, a symphonic song cycle of romantic heartbreak, loneliness and despair. In 1937, Arnold Schoenberg orchestrated Brahms’s Piano Quartet No. 1 and dressed it in symphonic splendour, a brilliant score that inspired the father of American ballet George Balanchine to choreograph it for the New York City Ballet in 1966 as the Brahms–Schoenberg Quartet. \n\nThis concert is dedicated to the late Dr Goh Keng Swee, founding patron of the SSO.",
+      "url": "https://www.sso.org.sg/whats-on/lan-shui-liao-chang-yong-wayfarer",
+      "source_id": "sso",
+      "source_name": "Singapore Symphony Orchestra",
+      "source_short_name": "SSO",
+      "color": "#9b2226"
+    }
+  ]
+}
