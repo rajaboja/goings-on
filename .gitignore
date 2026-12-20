@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cortex/
+AGENTS.md
+TODO.md
+*:Zone.Identifier
