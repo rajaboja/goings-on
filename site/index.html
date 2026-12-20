@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Goings On About Town</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <p class="eyebrow">Singapore</p>
+        <h1>Goings On About Town</h1>
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <div class="wrap toolbar-inner">
+        <nav class="period-tabs" aria-label="Time period">
+          <button type="button" class="tab" data-period="today" aria-pressed="false">
+            Today <span class="tab-count" data-count="today"></span>
+          </button>
+          <button type="button" class="tab" data-period="weekend" aria-pressed="false">
+            This weekend <span class="tab-count" data-count="weekend"></span>
+          </button>
+          <button type="button" class="tab" data-period="upcoming" aria-pressed="true">
+            Upcoming <span class="tab-count" data-count="upcoming"></span>
+          </button>
+        </nav>
+
+        <input
+          id="search-input"
+          class="search"
+          type="search"
+          placeholder="Search events or venues..."
+          aria-label="Search events"
+        />
+      </div>
+
+      <div class="wrap facet-row">
+        <div id="source-filters" class="pill-group" role="group" aria-label="Venues"></div>
+      </div>
+    </div>
+
+    <main class="wrap main-content" id="event-list" aria-live="polite"></main>
+
+    <dialog id="event-modal" class="modal">
+      <div class="modal-body">
+        <div class="modal-top">
+          <span id="modal-source" class="badge"></span>
+          <button id="modal-close" class="close-btn" type="button" aria-label="Close">
+            &times;
+          </button>
+        </div>
+        <h2 id="modal-title"></h2>
+        <dl class="modal-details">
+          <div>
+            <dt>When</dt>
+            <dd id="modal-when"></dd>
+          </div>
+          <div id="modal-location-row">
+            <dt>Where</dt>
+            <dd id="modal-location"></dd>
+          </div>
+        </dl>
+        <p id="modal-description" class="modal-description"></p>
+        <div class="modal-actions">
+          <a
+            id="modal-link"
+            class="btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Official event page &rarr;
+          </a>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>
