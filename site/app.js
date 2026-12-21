@@ -44,6 +44,35 @@ function formatFullTime(ev) {
   return `${datePart}, ${startText}`;
 }
 
+const MOON_ICON =
+  '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+const SUN_ICON =
+  '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>';
+
+function initThemeToggle() {
+  const btn = document.getElementById("theme-toggle");
+  const root = document.documentElement;
+  const saved = localStorage.getItem("theme");
+  const systemDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+  let theme = saved || (systemDark ? "dark" : "light");
+
+  const apply = (next) => {
+    theme = next;
+    root.dataset.theme = next;
+    btn.innerHTML = next === "dark" ? SUN_ICON : MOON_ICON;
+    const label = next === "dark" ? "Switch to light mode" : "Switch to dark mode";
+    btn.setAttribute("aria-label", label);
+    btn.title = label;
+  };
+
+  apply(theme);
+  btn.addEventListener("click", () => {
+    const next = theme === "dark" ? "light" : "dark";
+    localStorage.setItem("theme", next);
+    apply(next);
+  });
+}
+
 function openModal(ev) {
   const modal = document.getElementById("event-modal");
   document.getElementById("modal-source").textContent = ev.source_name;
@@ -74,6 +103,8 @@ function openModal(ev) {
 }
 
 async function init() {
+  initThemeToggle();
+
   const listEl = document.getElementById("event-list");
   const filterGroup = document.getElementById("source-filters");
   const searchInput = document.getElementById("search-input");
@@ -91,8 +122,7 @@ async function init() {
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
     payload = await resp.json();
   } catch (err) {
-    const box = document.createElement("div");
-    box.className = "empty-state";
+    const box = document.createElement("article");
     box.textContent = `Could not load events (${err.message}).`;
     listEl.appendChild(box);
     return;
@@ -156,8 +186,7 @@ async function init() {
     listEl.innerHTML = "";
 
     if (visible.length === 0) {
-      const box = document.createElement("div");
-      box.className = "empty-state";
+      const box = document.createElement("article");
       const msg = document.createElement("p");
       msg.textContent =
         activePeriod === "today"
@@ -170,6 +199,7 @@ async function init() {
       if (activePeriod !== "upcoming" && base.length > 0) {
         const showBtn = document.createElement("button");
         showBtn.type = "button";
+        showBtn.className = "contrast";
         showBtn.textContent = `Show all ${base.length} upcoming events`;
         showBtn.addEventListener("click", () => setPeriod("upcoming"));
         box.appendChild(showBtn);
@@ -188,11 +218,11 @@ async function init() {
       card.className = "card";
       card.addEventListener("click", () => openModal(ev));
 
-      const label = document.createElement("span");
+      const label = document.createElement("kbd");
       label.className = "card-label";
       label.textContent = ev.source_short_name || ev.source_name;
 
-      const title = document.createElement("h2");
+      const title = document.createElement("h3");
       title.className = "card-title";
       title.textContent = ev.title;
 
@@ -203,7 +233,7 @@ async function init() {
       card.append(label, title, date);
 
       if (ev.location) {
-        const loc = document.createElement("p");
+        const loc = document.createElement("small");
         loc.className = "card-location";
         loc.textContent = ev.location;
         card.appendChild(loc);
@@ -222,16 +252,18 @@ async function init() {
   for (const src of payload.sources) {
     const btn = document.createElement("button");
     btn.type = "button";
-    btn.className = "pill";
+    btn.className = "pill outline secondary";
     btn.setAttribute("aria-pressed", "false");
     btn.textContent = `${src.short_name || src.name} (${src.event_count})`;
     btn.addEventListener("click", () => {
       if (selectedSources.has(src.id)) {
         selectedSources.delete(src.id);
         btn.setAttribute("aria-pressed", "false");
+        btn.className = "pill outline secondary";
       } else {
         selectedSources.add(src.id);
         btn.setAttribute("aria-pressed", "true");
+        btn.className = "pill contrast";
       }
       render();
     });
