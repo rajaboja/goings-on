@@ -25,6 +25,16 @@
       "homepage": "https://www.parkrun.sg/",
       "description": "Free weekly 5k community run, jog, or walk every Saturday at 7:30am.\n\nLocations:\n• East Coast Park (parkrun.sg/eastcoastpark)\n• West Coast Park (parkrun.sg/westcoastpark)\n• Bishan-Ang Mo Kio Park (parkrun.sg/bishan)\n• Bedok Reservoir Park (parkrun.sg/bedokreservoir)\n• Bay East Garden (parkrun.sg/bayeastgarden)\n• Jurong Lake Gardens (parkrun.sg/juronglakegardens)\n\nCheck parkrun.sg/cancellations before heading out.",
       "color": "#111111"
+    },
+    {
+      "id": "filmhouse",
+      "name": "Filmhouse",
+      "short_name": "Filmhouse",
+      "type": "filmhouse",
+      "url": "https://filmhouse.sg/films/",
+      "homepage": "https://filmhouse.sg/films/",
+      "location": "Filmhouse, Golden Mile Tower",
+      "color": "#111111"
     }
   ]
 }
