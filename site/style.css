@@ -61,7 +61,6 @@ button.tab[aria-pressed="true"] {
   color: var(--pico-contrast);
   cursor: pointer;
 }
-.card:hover { border-top-color: var(--pico-contrast); }
 .card:hover .card-title { text-decoration: underline; text-underline-offset: 3px; }
 .card-label { display: inline-block; margin-bottom: 0.5rem; font-size: 0.72rem; text-transform: uppercase; }
 .card-title { margin: 0 0 0.35rem; font-size: 1.08rem; line-height: 1.3; text-wrap: balance; color: var(--pico-contrast); }
