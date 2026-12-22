@@ -11,6 +11,7 @@ from zoneinfo import ZoneInfo
 
 from icalendar import Calendar, Event as ICalEvent
 
+from scripts.adapters.filmhouse import parse_filmhouse_events
 from scripts.adapters.ical import parse_ical_events
 from scripts.adapters.weekly import parse_weekly_events
 
@@ -25,6 +26,7 @@ def fetch_text(url: str, timeout: int = 20) -> str:
 
 
 ADAPTERS: dict[str, Callable[..., list[dict[str, Any]]]] = {
+    "filmhouse": parse_filmhouse_events,
     "ical": parse_ical_events,
     "weekly": parse_weekly_events,
 }

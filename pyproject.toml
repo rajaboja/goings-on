@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "Lightweight Singapore events calendar aggregator"
 requires-python = ">=3.12"
 dependencies = [
+    "beautifulsoup4>=4.15.0",
     "icalendar>=6.0.0",
 ]
 
