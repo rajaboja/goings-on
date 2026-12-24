@@ -98,9 +98,14 @@ def run_scrape(
             source_statuses.append(entry)
             continue
 
+        source_days = (
+            int(source["window_days"])
+            if window_days is None and source.get("window_days") is not None
+            else days
+        )
         try:
             raw = fetcher(source["url"]) if source.get("url") else ""
-            parsed = adapter(raw, source, now=current, window_days=days, tz=tz)
+            parsed = adapter(raw, source, now=current, window_days=source_days, tz=tz)
             all_events.extend(parsed)
             entry["event_count"] = len(parsed)
         except Exception as exc:

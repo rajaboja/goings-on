@@ -243,3 +243,22 @@ def test_run_scrape_dispatches_filmhouse_and_builds_ics():
     assert len(vevents) == 4
     assert str(vevents[0].get("SUMMARY")) == "Look Back [4K]"
     assert str(vevents[0].get("LOCATION")) == "Filmhouse, Golden Mile Tower"
+
+
+def test_run_scrape_honors_per_source_window_days():
+    config = {
+        "default_window_days": 60,
+        "timezone": "Asia/Singapore",
+        "sources": [{**FILMHOUSE_SOURCE, "window_days": 7}],
+    }
+
+    now = datetime(2026, 12, 21, 14, 0, tzinfo=SGT)
+    payload = run_scrape(config, now=now, fetcher=lambda _url: SAMPLE_HTML)
+
+    assert payload["window_days"] == 60
+    assert payload["sources"][0]["event_count"] == 3
+    assert [e["start"] for e in payload["events"]] == [
+        "2026-12-25T16:30:00+08:00",
+        "2026-12-25T20:00:00+08:00",
+        "2026-12-27T20:30:00+08:00",
+    ]
