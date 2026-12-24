@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T16:40:04.718658+08:00",
+  "last_updated": "2026-12-24T14:07:01.881192+08:00",
   "timezone": "Asia/Singapore",
   "window_days": 60,
   "sources": [
@@ -7,15 +7,17 @@
       "id": "sso",
       "name": "Singapore Symphony Orchestra",
       "short_name": "SSO",
+      "event_type": "Concerts",
       "homepage": "https://www.sso.org.sg/whats-on",
       "color": "#9b2226",
       "status": "ok",
-      "event_count": 5
+      "event_count": 6
     },
     {
       "id": "parkrun",
       "name": "parkrun Singapore",
       "short_name": "parkrun",
+      "event_type": "Run",
       "homepage": "https://www.parkrun.sg/",
       "color": "#111111",
       "status": "ok",
@@ -25,181 +27,14 @@
       "id": "filmhouse",
       "name": "Filmhouse",
       "short_name": "Filmhouse",
+      "event_type": "Screenings",
       "homepage": "https://filmhouse.sg/films/",
       "color": "#111111",
       "status": "ok",
-      "event_count": 86
+      "event_count": 77
     }
   ],
   "events": [
-    {
-      "id": "filmhouse-126cc75d6aab",
-      "title": "Look Back",
-      "start": "2026-12-22T16:30:00+08:00",
-      "end": "2026-12-22T18:10:00+08:00",
-      "all_day": false,
-      "location": "Filmhouse, Golden Mile Tower",
-      "description": "2026 · 100mins · (PG) · Drama\nDirected by Hirokazu Kore-eda\nStarring Natsuki Deguchi, Aju Makita, Fuuri Nanase\n\nIn a quiet town, Fujino is a confident elementary school student whose clever four-panel manga strips earn her idolization from her peers. Her artistic ego is shaken when the school paper begins publishing the astonishingly detailed artwork of Kyomoto, a reclusive classmate who refuses to leave her room. What begins as bitter jealousy transforms into a life-changing friendship when the two young creators join forces, forging an intense creative bond that carries them through the triumphs, heartbreaks, and haunting tragedies of growing into adulthood.\n\nDirected by Hirokazu Kore-eda (Shoplifters, Monster) and adapted from Tatsuki Fujimoto’s (Chainsaw Man) one-shot manga of the same name, this acclaimed live-action drama premiered at the Venice International Film Festival. Shot on tactile 35mm film, Kore-eda’s sensitive adaptation pairs nuanced performances with a deeply moving exploration of artistic creation, grief, and the quiet human connections that forever shape our lives.\n\nIn Japanese with English subtitles.\n\nRated PG for Brief Nudity.",
-      "url": "https://filmhouse.sg/filmhouse-singapore/booknow/2258",
-      "source_id": "filmhouse",
-      "source_name": "Filmhouse",
-      "source_short_name": "Filmhouse",
-      "color": "#111111"
-    },
-    {
-      "id": "filmhouse-78448edcf329",
-      "title": "Wildwood",
-      "start": "2026-12-22T17:00:00+08:00",
-      "end": "2026-12-22T19:10:00+08:00",
-      "all_day": false,
-      "location": "Filmhouse, Golden Mile Tower",
-      "description": "2026 · 130mins · (PG13) · Animation\nDirected by Travis Knight\nStarring Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan\n\nWhen her baby brother Mac is whisked away into an impenetrable, uncharted forest by a murder of crows, young Prue and her classmate Curtis ventures on a rescue mission. They stumble into a hidden realm where talking animals, mystical creatures, and warring factions vie for control. Drawn into an impending war orchestrated by the vengeful Countess Alexandra, Prue and Curtis must navigate treacherous alliances to save Mac and preserve the fragile balance of the magical wood.\n\nDirected by Travis Knight and produced by Laika(Coraline, Kubo and the Two Strings), this epic stop-motion fantasy adapts Colin Meloy’s beloved novel into the animation studio’s most ambitious feature to date. Featuring the voices of Carey Mulligan, Mahershala Ali, and Angela Bassett, the film blends tactile, hand-crafted puppet craft with sprawling scale, offering a thrilling and breathtaking coming-of-age adventure.\n\nIn English\n\nRated PG13 for Some Violence.",
-      "url": "https://filmhouse.sg/filmhouse-singapore/booknow/2256",
-      "source_id": "filmhouse",
-      "source_name": "Filmhouse",
-      "source_short_name": "Filmhouse",
-      "color": "#111111"
-    },
-    {
-      "id": "filmhouse-7f7ea2ec77b9",
-      "title": "The House on the Moon [4K]",
-      "start": "2026-12-22T17:30:00+08:00",
-      "end": "2026-12-22T19:14:00+08:00",
-      "all_day": false,
-      "location": "Filmhouse, Golden Mile Tower",
-      "description": "2026 · 104mins · (NC16) · Action/Adventure\nDirected by Nelson Yeo\nStarring Lim Shi-An, Dominick Rustam-Chartrand, Akira Huang\n\nIn a fantastical realm where the sun is dying, the legendary archer Ho Yi vanishes on a desperate quest to restore its light. Consumed by worry, his lover and fairy maiden Chang Er, adventures to the moon's unexplored dark side to find him. Crossing paths with an earthbound bandit whose vessel crash-lands in her domain, the mismatched pair must navigate dreamlike topographies, ancient mythologies, and their conflicting desires in a race against cosmic darkness.\n\nDirected by Nelson Yeo, this spellbinding Singaporean-Taiwanese co-production premiered in competition at Locarno Film Festival 2026. Blending folklore, surrealist imagery, and poignant intimacy, the film offers a visually poetic and hauntingly romantic reimagining of the classic Eastern mythology.\n\n*Join us on November 12 for the opening screening and an in-person Q&A with Director Nelson Yeo, and lead actress Shi-An Lim\n\nIn Mandarin with English subtitles.\n\nRated NC16 for Sexual Scene and Some Mature Content. The Way Of The Sword: Wuxia Masters is co-presented by Filmhouse and Momo Film Co, and supported by Singapore Film Society",
-      "url": "https://filmhouse.sg/filmhouse-singapore/booknow/2259",
-      "source_id": "filmhouse",
-      "source_name": "Filmhouse",
-      "source_short_name": "Filmhouse",
-      "color": "#111111"
-    },
-    {
-      "id": "filmhouse-809587ee15ab",
-      "title": "Ah Girl [Live Q&A]",
-      "start": "2026-12-22T19:30:00+08:00",
-      "end": "2026-12-22T21:09:00+08:00",
-      "all_day": false,
-      "location": "Filmhouse, Golden Mile Tower",
-      "description": "2026 · 99mins · (PG13) · Drama\nDirected by Ang Geck Geck\nStarring Xuan Jing Ong, Sydney Wong, Carrie Wong\n\nJoin us on 22 Dec for a special Q&A with Director Ang Geck Geck Priscilla and Actor Benjaming Heng, Moderated by Michelle Png, on the theme of \"The Families we Grow In\"\n\nBenjamin Heng is a Singaporean actor and realtor who has been in real estate since 2007. He recently played Uncle Sam in the film Ah Girl. As a Division Director at ERA Singapore, he leads Benjamin Heng Division, mentors fellow agents and helps buyers and sellers make confident property decisions.\n\nMichelle Png is a Senior Counsellor at Care Corner Counselling Centre with a Master’s Degree in Professional Counselling and 16 years of clinical experience. She specializes in Emotionally Focused Couple Therapy (EFCT), trauma recovery, and divorce counselling, employing a client-centered, evidence-based approach to support individuals and couples through complex relational and life transitions. Michelle is a Registered Clinical Supervisor and Master Clinical Counsellor with the Singapore Association for Counselling (SAC) and a Clinical Member of the International Centre for Excellence in Emotionally Focused Therapy (ICEEFT).\n\nIn the aftermath of her parents’ separation, seven-year-old Ah Girl navigates her new life in a cramped apartment with her younger sister, irritable grandmother, and aloof father. Caught between daily squabbles and visits from her erratic mother, Ah Girl yearns for attention and a sense of normalcy. When the mother tries to reclaim custody of her two children, Ah Girl stumbles to physically and emotionally hold her family together.\n\nDirected by Ang Geck Geck Priscilla in her poignant feature debut, this semi-autobiographical drama premiered at the International Film Festival Rotterdam, where it clinched the Youth Jury Award and subsequently the Best Asian Feature Film at the Singapore International Film Festival. Lauded for Ong Xuan Jing’s expressive performance, Ah Girl delicately portrays the tumultuous experience of a child catching on to their parents' flaws.\n\nIn Mandarin and English with English subtitles.\n\nRated PG13 for Some Coarse Language and Sexual References.",
-      "url": "https://filmhouse.sg/filmhouse-singapore/booknow/2240",
-      "source_id": "filmhouse",
-      "source_name": "Filmhouse",
-      "source_short_name": "Filmhouse",
-      "color": "#111111"
-    },
-    {
-      "id": "filmhouse-ee0a3d4cff67",
-      "title": "Ryuichi Sakamoto | Opus",
-      "start": "2026-12-22T20:00:00+08:00",
-      "end": "2026-12-22T21:43:00+08:00",
-      "all_day": false,
-      "location": "Filmhouse, Golden Mile Tower",
-      "description": "103mins · (G)\nDirected by Neo Sora\nStarring Ryuichi Sakamoto\n\n\"Ars longa, vita brevis\" – art is long, life is short. This is one of Japanese music icon Ryuichi Sakamoto's favorite quotes, and the message that he leaves for viewers at the end of his final concert film, shot before he succumbed to cancer in March 2023. Consisting of only Sakamoto and his piano, Opus features the final live performances of 20 songs that Sakamoto meticulously curated to encapsulate his distinguished 40-year career.\n\nIn Japanese with English subtitles.\n\nRated G.",
-      "url": "https://filmhouse.sg/filmhouse-singapore/booknow/2169",
-      "source_id": "filmhouse",
-      "source_name": "Filmhouse",
-      "source_short_name": "Filmhouse",
-      "color": "#111111"
-    },
-    {
-      "id": "filmhouse-4d63ba05a174",
-      "title": "Fjord",
-      "start": "2026-12-22T20:20:00+08:00",
-      "end": "2026-12-22T22:46:00+08:00",
-      "all_day": false,
-      "location": "Filmhouse, Golden Mile Tower",
-      "description": "2026 · 146mins · (NC16) · Drama\nDirected by Cristian Mungiu\nStarring Sebastian Stan, Renate Reinsve, Lisa Carlehed\n\nThe Gheorghius, a devout Romanian Norwegian couple, resettle in a village set in a distant fjord where they become close to their neighbours, the Halbergs. Their children bond despite their different education. When adolescent Elia Gheorghiu shows up at school with some bruises on her body, the community asks itself if the traditional education that the Gheorghiu children get from their parents might have anything to do with it.\n\nWinner of the Palme d’Or at the Cannes Film Festival, Fjord marks another masterclass in moral ambiguity from director Cristian Mungiu (4 Months, 3 Weeks and 2 Days, R.M.N.). Anchored by magnetic, career-defining performances from Stan and Reinsve, the film dissects the terrifying machinery of state intervention with surgical narrative precision. Framed in stark long-take cinematography that captures the icy, claustrophobic grandeur of its Scandinavian setting, Fjord is an explosive, thought-provoking drama bound to spark debate.\n\nIn Romanian and Norwegian with English subtitles.\n\nRated NC16 for Some Nudity.\n\nTW: Contains depictions of self-harm.",
-      "url": "https://filmhouse.sg/filmhouse-singapore/booknow/2257",
-      "source_id": "filmhouse",
-      "source_name": "Filmhouse",
-      "source_short_name": "Filmhouse",
-      "color": "#111111"
-    },
-    {
-      "id": "filmhouse-04fa99021770",
-      "title": "All of a Sudden",
-      "start": "2026-12-23T16:00:00+08:00",
-      "end": "2026-12-23T19:16:00+08:00",
-      "all_day": false,
-      "location": "Filmhouse, Golden Mile Tower",
-      "description": "196mins · (PG) · Drama\nDirected by Ryusuke Hamaguchi\nStarring Virginie Efira, Tao Okamoto, Kyōzō Nagatsuka\n\nDirector of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.\n\nMarking the anticipated return of Academy Award-winning filmmaker Ryûsuke Hamaguchi ( Drive My Car , Evil Does Not Exist ), All of a Sudden is another masterclass in dialogue, patient character study, and psychological nuance. Hamaguchi’s understated direction draws out razor-sharp, naturalistic ensemble performances, turning simple room conversations into sequences of genuine emotional suspense\n\nIn French with English subtitles.\n\nRated PG.",
-      "url": "https://filmhouse.sg/filmhouse-singapore/booknow/2261",
-      "source_id": "filmhouse",
-      "source_name": "Filmhouse",
-      "source_short_name": "Filmhouse",
-      "color": "#111111"
-    },
-    {
-      "id": "filmhouse-697bf9055040",
-      "title": "Evil Does Not Exist",
-      "start": "2026-12-23T16:20:00+08:00",
-      "end": "2026-12-23T18:06:00+08:00",
-      "all_day": false,
-      "location": "Filmhouse, Golden Mile Tower",
-      "description": "106mins · (PG) · Drama\nDirected by Ryusuke Hamaguchi\nStarring Hitoshi Omika, Ryo Nishikawa, Ryuji Kosaka\n\nTakumi and his daughter Hana live in Mizubiki Village, close to Tokyo. One day, the village inhabitants become aware of a plan to build a camping site near Takumi's house offering city residents a comfortable \"escape\" to nature.\n\nIn Japanese with English subtitles.\n\nRated PG for Some Violence.",
-      "url": "https://filmhouse.sg/filmhouse-singapore/booknow/2260",
-      "source_id": "filmhouse",
-      "source_name": "Filmhouse",
-      "source_short_name": "Filmhouse",
-      "color": "#111111"
-    },
-    {
-      "id": "filmhouse-934fe0951e92",
-      "title": "Look Back",
-      "start": "2026-12-23T17:00:00+08:00",
-      "end": "2026-12-23T18:40:00+08:00",
-      "all_day": false,
-      "location": "Filmhouse, Golden Mile Tower",
-      "description": "2026 · 100mins · (PG) · Drama\nDirected by Hirokazu Kore-eda\nStarring Natsuki Deguchi, Aju Makita, Fuuri Nanase\n\nIn a quiet town, Fujino is a confident elementary school student whose clever four-panel manga strips earn her idolization from her peers. Her artistic ego is shaken when the school paper begins publishing the astonishingly detailed artwork of Kyomoto, a reclusive classmate who refuses to leave her room. What begins as bitter jealousy transforms into a life-changing friendship when the two young creators join forces, forging an intense creative bond that carries them through the triumphs, heartbreaks, and haunting tragedies of growing into adulthood.\n\nDirected by Hirokazu Kore-eda (Shoplifters, Monster) and adapted from Tatsuki Fujimoto’s (Chainsaw Man) one-shot manga of the same name, this acclaimed live-action drama premiered at the Venice International Film Festival. Shot on tactile 35mm film, Kore-eda’s sensitive adaptation pairs nuanced performances with a deeply moving exploration of artistic creation, grief, and the quiet human connections that forever shape our lives.\n\nIn Japanese with English subtitles.\n\nRated PG for Brief Nudity.",
-      "url": "https://filmhouse.sg/filmhouse-singapore/booknow/2262",
-      "source_id": "filmhouse",
-      "source_name": "Filmhouse",
-      "source_short_name": "Filmhouse",
-      "color": "#111111"
-    },
-    {
-      "id": "filmhouse-3a4c268927b4",
-      "title": "The Lord of the Rings: The Two Towers [4K]",
-      "start": "2026-12-23T19:00:00+08:00",
-      "end": "2026-12-23T21:59:00+08:00",
-      "all_day": false,
-      "location": "Filmhouse, Golden Mile Tower",
-      "description": "179mins · (PG) · Action/Adventure\nDirected by Peter Jackson\nStarring Elijah Wood, Ian McKellen, Viggo Mortensen\n\nFrodo Baggins and the other members of the Fellowship continue on their sacred quest to destroy the One Ring--but on separate paths. Their destinies lie at two towers - Orthanc Tower in Isengard, where the corrupt wizard Saruman awaits, and Sauron's fortress at Barad-dur, deep within the dark lands of Mordor.\n\n“All we have to decide is what to do with the time that is given us.” Ticketholders for all three films can claim a collectible ticket at the box office. While stocks last! “One day to rule them all, One day to find them, One day to bring them all and in the darkness bind them.” That day is 26 Dec at Filmhouse! Join us for the LORD OF THE RINGS TRILOGY COMMUNITY MARATHON happening that day from 12pm to 11pm organised with Crimson Star Comics. Marathon activities and festivities to be announced soon!\n\nIn English.\n\nRated PG.",
-      "url": "https://filmhouse.sg/filmhouse-singapore/booknow/2129",
-      "source_id": "filmhouse",
-      "source_name": "Filmhouse",
-      "source_short_name": "Filmhouse",
-      "color": "#111111"
-    },
-    {
-      "id": "filmhouse-abcd1d62d0cc",
-      "title": "Nausicaä of the Valley of the Wind",
-      "start": "2026-12-23T19:30:00+08:00",
-      "end": "2026-12-23T21:27:00+08:00",
-      "all_day": false,
-      "location": "Filmhouse, Golden Mile Tower",
-      "description": "117mins · (PG) · Animation\nDirected by Hayao Miyazaki\nStarring Sumi Shimamoto, Ichiro Nagai, Gorō Naya\n\nIn the apocalyptic aftermath of war, humanity clings to survival along the fringes of the Toxic Jungle. Nausicaä, the princess of the Valley of the Wind, possesses a gift for communicating with the giant creatures. When a military empire invades her home to excavate and reawaken an ancient biomechanical superweapon, Nausicaä risks her life across war zones and toxic wastelands to halt the catastrophic cycle of retaliation.\n\nDirected by Hayao Miyazaki and adapted from his own epic manga, the film landmark served as the catalyst for the founding of Studio Ghibli. Celebrated for its worldbuilding, Joe Hisaishi’s iconic musical score, and a fiercely pacifist heroine, the film remains a classic of science fiction and environmental storytelling.\n\nIn Japanese with English subtitles.\n\nRated PG.",
-      "url": "https://filmhouse.sg/filmhouse-singapore/booknow/2122",
-      "source_id": "filmhouse",
-      "source_name": "Filmhouse",
-      "source_short_name": "Filmhouse",
-      "color": "#111111"
-    },
-    {
-      "id": "filmhouse-a71ea8ee66cd",
-      "title": "Amélie (25th Anniversary)",
-      "start": "2026-12-23T20:00:00+08:00",
-      "end": "2026-12-23T22:02:00+08:00",
-      "all_day": false,
-      "location": "Filmhouse, Golden Mile Tower",
-      "description": "2001 · 122mins · (M18) · Drama\nDirected by Jean-Pierre Jeunet\nStarring Audrey Tautou, Mathieu Kassovitz, Rufus\n\nIn the bustling, hyper-saturated streets of Montmartre, shy and eccentric waitress Amélie Poulain discovers a hidden tin box of childhood treasures in her apartment. When she successfully returns it to its rightful owner, she embarks on a whimsical, clandestine crusade to orchestrate small moments of joy and justice in the lives of the colorful Parisian misfits around her. But as she plays guardian angel to others, Amélie must find the courage to pursue her own elusive romance.\n\nA globe-conquering cultural phenomenon, Jean-Pierre Jeunet’s magical realist romance remains one of the most beloved French films ever made. Powered by Audrey Tautou’s star-making performance and Yann Tiersen’s iconic accordion-laced score, Amélie is a visually intoxicating, unapologetically joyful cinematic confection that will leave you floating out of the theater.\n\nIn French with English subtitles\n\nRated M18 for Sexual Content,\n\nWith the support of French Embassy, part of vOilah! French film festival",
-      "url": "https://filmhouse.sg/filmhouse-singapore/booknow/2186",
-      "source_id": "filmhouse",
-      "source_name": "Filmhouse",
-      "source_short_name": "Filmhouse",
-      "color": "#111111"
-    },
     {
       "id": "filmhouse-1010bf0be615",
       "title": "Fjord",
@@ -212,6 +47,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -226,6 +62,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -240,6 +77,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -254,6 +92,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -268,6 +107,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -282,6 +122,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -296,6 +137,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -310,6 +152,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -324,6 +167,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -338,6 +182,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -352,6 +197,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -366,6 +212,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -380,6 +227,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -394,6 +242,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -408,6 +257,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -422,20 +272,22 @@
       "source_id": "parkrun",
       "source_name": "parkrun Singapore",
       "source_short_name": "parkrun",
+      "event_type": "Run",
       "color": "#111111"
     },
     {
-      "id": "filmhouse-a48679a53730",
-      "title": "The Lord of the Rings: The Fellowship of the Ring [4K, LastChance]",
+      "id": "filmhouse-792a05dd76b5",
+      "title": "The Lord of the Rings: The Fellowship of the Ring [4K, LastChance, Sold Out]",
       "start": "2026-12-26T12:00:00+08:00",
       "end": "2026-12-26T14:59:00+08:00",
       "all_day": false,
       "location": "Filmhouse, Golden Mile Tower",
       "description": "179mins · (PG) · Action/Adventure\nDirected by Peter Jackson\nStarring Elijah Wood, Ian McKellen, Viggo Mortensen\n\nYoung hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.\n\n“All we have to decide is what to do with the time that is given us.” Ticketholders for all three films can claim a collectible ticket at the box office. While stocks last! “One day to rule them all, One day to find them, One day to bring them all and in the darkness bind them.” That day is 26 Dec at Filmhouse! Join us for the LORD OF THE RINGS TRILOGY COMMUNITY MARATHON happening that day from 12pm to 11pm organised with Crimson Star Comics. Marathon activities and festivities to be announced soon!\n\nIn English .\n\nRated PG.",
-      "url": "https://filmhouse.sg/filmhouse-singapore/booknow/2126",
+      "url": "https://filmhouse.sg/film/253/the-lord-of-the-rings-the-fellowship-of-the-ring",
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -450,6 +302,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -464,20 +317,22 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
-      "id": "filmhouse-375f6da09d09",
-      "title": "The Lord of the Rings: The Two Towers [4K, LastChance]",
+      "id": "filmhouse-6a443f0ecb0b",
+      "title": "The Lord of the Rings: The Two Towers [4K, LastChance, Sold Out]",
       "start": "2026-12-26T15:40:00+08:00",
       "end": "2026-12-26T18:39:00+08:00",
       "all_day": false,
       "location": "Filmhouse, Golden Mile Tower",
       "description": "179mins · (PG) · Action/Adventure\nDirected by Peter Jackson\nStarring Elijah Wood, Ian McKellen, Viggo Mortensen\n\nFrodo Baggins and the other members of the Fellowship continue on their sacred quest to destroy the One Ring--but on separate paths. Their destinies lie at two towers - Orthanc Tower in Isengard, where the corrupt wizard Saruman awaits, and Sauron's fortress at Barad-dur, deep within the dark lands of Mordor.\n\n“All we have to decide is what to do with the time that is given us.” Ticketholders for all three films can claim a collectible ticket at the box office. While stocks last! “One day to rule them all, One day to find them, One day to bring them all and in the darkness bind them.” That day is 26 Dec at Filmhouse! Join us for the LORD OF THE RINGS TRILOGY COMMUNITY MARATHON happening that day from 12pm to 11pm organised with Crimson Star Comics. Marathon activities and festivities to be announced soon!\n\nIn English.\n\nRated PG.",
-      "url": "https://filmhouse.sg/filmhouse-singapore/booknow/2130",
+      "url": "https://filmhouse.sg/film/268/the-lord-of-the-rings-the-two-towers",
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -492,6 +347,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -506,6 +362,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -520,6 +377,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -534,6 +392,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -548,6 +407,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -562,6 +422,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -576,6 +437,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -590,6 +452,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -604,6 +467,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -618,6 +482,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -632,6 +497,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -646,6 +512,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -660,6 +527,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -674,6 +542,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -688,6 +557,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -702,6 +572,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -716,6 +587,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -730,6 +602,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -744,6 +617,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -758,6 +632,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -772,6 +647,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -786,6 +662,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -800,6 +677,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -814,6 +692,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -828,6 +707,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -842,6 +722,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -856,6 +737,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -870,6 +752,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -884,6 +767,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -898,6 +782,7 @@
       "source_id": "sso",
       "source_name": "Singapore Symphony Orchestra",
       "source_short_name": "SSO",
+      "event_type": "Concerts",
       "color": "#9b2226"
     },
     {
@@ -912,6 +797,37 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
+      "color": "#111111"
+    },
+    {
+      "id": "filmhouse-10810e234b0c",
+      "title": "Blade Runner [4K]",
+      "start": "2027-01-08T20:30:00+08:00",
+      "end": "2027-01-08T22:28:00+08:00",
+      "all_day": false,
+      "location": "Filmhouse, Golden Mile Tower",
+      "description": "118mins · (NC16) · Sci-Fi/Fantasy\nDirected by Ridley Scott\nStarring Harrison Ford, Rutger Hauer, Sean Young\n\nIn the smog-choked dystopian Los Angeles of 2019, blade runner Rick Deckard is called out of retirement to terminate a quartet of replicants who have escaped to Earth seeking their creator for a way to extend their short life spans.\n\nYou’d be angry too if you could only dream of electric sheep… This film is an Electric Dream, showing as part of our 3-part showcase JAN A.I.. Limited screenings this January and February.\n\nIn English.\n\nRated NC16 for Violence.",
+      "url": "https://filmhouse.sg/filmhouse-singapore/booknow/2328",
+      "source_id": "filmhouse",
+      "source_name": "Filmhouse",
+      "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
+      "color": "#111111"
+    },
+    {
+      "id": "filmhouse-e16b9c7904ec",
+      "title": "Blade Runner 2049 [4K]",
+      "start": "2027-01-09T13:00:00+08:00",
+      "end": "2027-01-09T15:44:00+08:00",
+      "all_day": false,
+      "location": "Filmhouse, Golden Mile Tower",
+      "description": "164mins · (M18) · Sci-Fi/Fantasy\nDirected by Denis Villeneuve\nStarring Ryan Gosling, Harrison Ford, Ana de Armas\n\nThirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years.\n\nYou’d be angry too if you could only dream of electric sheep… This film is an Electric Dream, showing as part of our 3-part showcase JAN A.I.. Limited screenings this January and February.\n\nIn English.\n\nRated M18 for Sexual Scene and Violence.",
+      "url": "https://filmhouse.sg/filmhouse-singapore/booknow/2332",
+      "source_id": "filmhouse",
+      "source_name": "Filmhouse",
+      "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -926,6 +842,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -940,6 +857,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -954,6 +872,7 @@
       "source_id": "sso",
       "source_name": "Singapore Symphony Orchestra",
       "source_short_name": "SSO",
+      "event_type": "Concerts",
       "color": "#9b2226"
     },
     {
@@ -968,6 +887,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -982,6 +902,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -996,6 +917,22 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
+      "color": "#111111"
+    },
+    {
+      "id": "filmhouse-23244d73e076",
+      "title": "Blade Runner 2049 [4K]",
+      "start": "2027-01-12T19:30:00+08:00",
+      "end": "2027-01-12T22:14:00+08:00",
+      "all_day": false,
+      "location": "Filmhouse, Golden Mile Tower",
+      "description": "164mins · (M18) · Sci-Fi/Fantasy\nDirected by Denis Villeneuve\nStarring Ryan Gosling, Harrison Ford, Ana de Armas\n\nThirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years.\n\nYou’d be angry too if you could only dream of electric sheep… This film is an Electric Dream, showing as part of our 3-part showcase JAN A.I.. Limited screenings this January and February.\n\nIn English.\n\nRated M18 for Sexual Scene and Violence.",
+      "url": "https://filmhouse.sg/filmhouse-singapore/booknow/2333",
+      "source_id": "filmhouse",
+      "source_name": "Filmhouse",
+      "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -1010,6 +947,7 @@
       "source_id": "sso",
       "source_name": "Singapore Symphony Orchestra",
       "source_short_name": "SSO",
+      "event_type": "Concerts",
       "color": "#9b2226"
     },
     {
@@ -1024,6 +962,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -1038,6 +977,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -1052,6 +992,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -1066,6 +1007,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -1080,6 +1022,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -1094,6 +1037,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -1108,6 +1052,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -1122,6 +1067,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -1136,6 +1082,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -1150,6 +1097,7 @@
       "source_id": "sso",
       "source_name": "Singapore Symphony Orchestra",
       "source_short_name": "SSO",
+      "event_type": "Concerts",
       "color": "#9b2226"
     },
     {
@@ -1164,6 +1112,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -1178,6 +1127,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -1192,6 +1142,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -1206,6 +1157,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -1220,6 +1172,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -1234,6 +1187,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -1248,6 +1202,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -1262,6 +1217,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -1276,6 +1232,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -1290,6 +1247,7 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
     },
     {
@@ -1304,6 +1262,7 @@
       "source_id": "sso",
       "source_name": "Singapore Symphony Orchestra",
       "source_short_name": "SSO",
+      "event_type": "Concerts",
       "color": "#9b2226"
     },
     {
@@ -1318,7 +1277,23 @@
       "source_id": "filmhouse",
       "source_name": "Filmhouse",
       "source_short_name": "Filmhouse",
+      "event_type": "Screenings",
       "color": "#111111"
+    },
+    {
+      "id": "sso-d38d641847c3",
+      "title": "Symphony In The Gardens",
+      "start": "2027-02-20T18:00:00+08:00",
+      "end": "2027-02-20T19:00:00+08:00",
+      "all_day": false,
+      "location": "Shaw Foundation Symphony Stage, Singapore Botanic Gardens",
+      "description": "Celebrate the Chinese New Year season at the Singapore Botanic Gardens with music! Join the Singapore Symphony Orchestra and our Conductor Joshua Tan in a festive programme celebrating the arrival of Spring. A perfect occasion for friends and family, picnics and pets!",
+      "url": "https://www.sso.org.sg/whats-on/symphony-in-the-gardens-2027-feb",
+      "source_id": "sso",
+      "source_name": "Singapore Symphony Orchestra",
+      "source_short_name": "SSO",
+      "event_type": "Concerts",
+      "color": "#9b2226"
     }
   ]
 }

@@ -7,6 +7,7 @@
       "name": "Singapore Symphony Orchestra",
       "short_name": "SSO",
       "type": "ical",
+      "event_type": "Concerts",
       "url": "https://www.sso.org.sg/api/ics",
       "homepage": "https://www.sso.org.sg/whats-on",
       "color": "#9b2226"
@@ -16,6 +17,7 @@
       "name": "parkrun Singapore",
       "short_name": "parkrun",
       "type": "weekly",
+      "event_type": "Run",
       "title": "parkrun Singapore — Free 5k",
       "weekday": "saturday",
       "start_time": "07:30",
@@ -31,6 +33,7 @@
       "name": "Filmhouse",
       "short_name": "Filmhouse",
       "type": "filmhouse",
+      "event_type": "Screenings",
       "url": "https://filmhouse.sg/films/",
       "homepage": "https://filmhouse.sg/films/",
       "location": "Filmhouse, Golden Mile Tower",
