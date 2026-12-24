@@ -51,6 +51,7 @@ SOURCE = {
     "name": "Singapore Symphony Orchestra",
     "short_name": "SSO",
     "type": "ical",
+    "event_type": "Concerts",
     "url": "https://www.sso.org.sg/api/ics",
     "homepage": "https://www.sso.org.sg/whats-on",
     "color": "#9b2226",
@@ -71,6 +72,7 @@ def test_parse_ical_filters_rolling_window_and_converts_to_sgt():
     assert concert["url"] == "https://www.sso.org.sg/whats-on/new-year-2027"
     assert concert["source_id"] == "sso"
     assert concert["source_name"] == "Singapore Symphony Orchestra"
+    assert concert["event_type"] == "Concerts"
     assert concert["color"] == "#9b2226"
     assert "Festive gala evening." in concert["description"]
     assert concert["id"]
@@ -168,7 +170,9 @@ def test_run_scrape_writes_outputs_and_isolates_source_errors(tmp_path):
     statuses = {s["id"]: s for s in events_json["sources"]}
     assert statuses["sso"]["status"] == "ok"
     assert statuses["sso"]["event_count"] == 2
+    assert statuses["sso"]["event_type"] == "Concerts"
     assert statuses["broken"]["status"] == "error"
+    assert statuses["broken"]["event_type"] == ""
     assert "network timeout" in statuses["broken"]["error"]
 
     all_ics = (tmp_path / "all.ics").read_bytes()

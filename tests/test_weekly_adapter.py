@@ -11,6 +11,7 @@ PARKRUN_SOURCE = {
     "name": "parkrun Singapore",
     "short_name": "parkrun",
     "type": "weekly",
+    "event_type": "Run",
     "title": "parkrun Singapore (5k)",
     "weekday": "saturday",
     "start_time": "07:30",
@@ -36,6 +37,7 @@ def test_parse_weekly_generates_next_saturday():
     assert ev["location"] == "6 parks across Singapore"
     assert ev["url"] == "https://www.parkrun.sg/"
     assert ev["source_id"] == "parkrun"
+    assert ev["event_type"] == "Run"
 
 
 def test_parse_weekly_on_same_weekday_before_and_after_event():

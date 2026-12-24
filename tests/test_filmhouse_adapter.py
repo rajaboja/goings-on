@@ -13,6 +13,7 @@ FILMHOUSE_SOURCE = {
     "name": "Filmhouse",
     "short_name": "Filmhouse",
     "type": "filmhouse",
+    "event_type": "Screenings",
     "url": "https://filmhouse.sg/films/",
     "homepage": "https://filmhouse.sg/films/",
     "location": "Filmhouse, Golden Mile Tower",
@@ -150,6 +151,7 @@ def test_parse_filmhouse_extracts_fields_tags_and_sgt_timestamps():
     assert ev["source_id"] == "filmhouse"
     assert ev["source_name"] == "Filmhouse"
     assert ev["source_short_name"] == "Filmhouse"
+    assert ev["event_type"] == "Screenings"
     assert ev["color"] == "#111111"
     assert ev["id"].startswith("filmhouse-")
     assert "Directed by Hirokazu Kore-eda" in ev["description"]

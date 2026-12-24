@@ -86,6 +86,7 @@ def run_scrape(
             "id": source["id"],
             "name": source["name"],
             "short_name": source.get("short_name", source["name"]),
+            "event_type": source.get("event_type", ""),
             "homepage": source.get("homepage", ""),
             "color": source.get("color", "#2563eb"),
             "status": "ok",

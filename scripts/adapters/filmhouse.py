@@ -159,6 +159,7 @@ def parse_filmhouse_events(
     source_id = source["id"]
     source_name = source["name"]
     source_short_name = source.get("short_name", source_name)
+    event_type = source.get("event_type", "")
     color = source.get("color", "#111111")
 
     events: list[dict[str, Any]] = []
@@ -251,6 +252,7 @@ def parse_filmhouse_events(
                     "source_id": source_id,
                     "source_name": source_name,
                     "source_short_name": source_short_name,
+                    "event_type": event_type,
                     "color": color,
                 }
             )
