@@ -37,7 +37,27 @@ function matchesPeriod(ev, period, bounds) {
   return key >= bounds.todayKey && key <= bounds.upcomingEndKey;
 }
 
-function shouldShowSourcePill(count, isSelected) {
+function getEventTypes(events) {
+  const types = new Set();
+  for (const ev of events) {
+    const t = (ev.event_type || "").trim();
+    if (t) types.add(t);
+  }
+  return Array.from(types).sort((a, b) => a.localeCompare(b));
+}
+
+function matchesEventTypes(ev, selectedTypes) {
+  if (selectedTypes.size === 0) return true;
+  return selectedTypes.has((ev.event_type || "").trim());
+}
+
+function matchesSearch(ev, query) {
+  if (!query) return true;
+  const haystack = `${ev.title || ""} ${ev.location || ""} ${ev.description || ""} ${ev.source_name || ""} ${ev.event_type || ""}`.toLowerCase();
+  return haystack.includes(query);
+}
+
+function shouldShowFilterPill(count, isSelected) {
   return count > 0 || isSelected;
 }
 
@@ -129,7 +149,7 @@ async function init() {
   initThemeToggle();
 
   const listEl = document.getElementById("event-list");
-  const filterGroup = document.getElementById("source-filters");
+  const filterGroup = document.getElementById("type-filters");
   const searchInput = document.getElementById("search-input");
   const tabs = Array.from(document.querySelectorAll(".tab[data-period]"));
   const modal = document.getElementById("event-modal");
@@ -159,20 +179,14 @@ async function init() {
     upcomingEndKey: addOneMonthKey(todayKey),
   };
 
-  const selectedSources = new Set();
-  const sourceButtons = new Map();
+  const eventTypes = getEventTypes(payload.events);
+  const selectedTypes = new Set();
+  const typeButtons = new Map();
   let activePeriod = DEFAULT_PERIOD;
   let searchQuery = "";
 
-  function matchesSearch(ev) {
-    if (!searchQuery) return true;
-    const haystack = `${ev.title} ${ev.location} ${ev.description} ${ev.source_name}`.toLowerCase();
-    return haystack.includes(searchQuery);
-  }
-
   function matchesBaseFilters(ev) {
-    if (selectedSources.size > 0 && !selectedSources.has(ev.source_id)) return false;
-    return matchesSearch(ev);
+    return matchesEventTypes(ev, selectedTypes) && matchesSearch(ev, searchQuery);
   }
 
   function setPeriod(period) {
@@ -193,16 +207,16 @@ async function init() {
     }
 
     const inPeriod = payload.events.filter(
-      (ev) => matchesSearch(ev) && matchesPeriod(ev, activePeriod, periodBounds)
+      (ev) => matchesSearch(ev, searchQuery) && matchesPeriod(ev, activePeriod, periodBounds)
     );
     let visiblePills = 0;
-    for (const src of payload.sources) {
-      const btn = sourceButtons.get(src.id);
+    for (const type of eventTypes) {
+      const btn = typeButtons.get(type);
       if (!btn) continue;
-      const count = inPeriod.filter((ev) => ev.source_id === src.id).length;
-      const show = shouldShowSourcePill(count, selectedSources.has(src.id));
+      const count = inPeriod.filter((ev) => (ev.event_type || "").trim() === type).length;
+      const show = shouldShowFilterPill(count, selectedTypes.has(type));
       btn.hidden = !show;
-      btn.textContent = `${src.short_name || src.name} (${count})`;
+      btn.textContent = `${type} (${count})`;
       if (show) visiblePills += 1;
     }
     filterGroup.hidden = visiblePills === 0;
@@ -277,25 +291,25 @@ async function init() {
     tab.addEventListener("click", () => setPeriod(tab.dataset.period));
   }
 
-  for (const src of payload.sources) {
+  for (const type of eventTypes) {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "pill outline secondary";
     btn.setAttribute("aria-pressed", "false");
-    btn.textContent = `${src.short_name || src.name} (${src.event_count})`;
+    btn.textContent = type;
     btn.addEventListener("click", () => {
-      if (selectedSources.has(src.id)) {
-        selectedSources.delete(src.id);
+      if (selectedTypes.has(type)) {
+        selectedTypes.delete(type);
         btn.setAttribute("aria-pressed", "false");
         btn.className = "pill outline secondary";
       } else {
-        selectedSources.add(src.id);
+        selectedTypes.add(type);
         btn.setAttribute("aria-pressed", "true");
         btn.className = "pill contrast";
       }
       render();
     });
-    sourceButtons.set(src.id, btn);
+    typeButtons.set(type, btn);
     filterGroup.appendChild(btn);
   }
 
@@ -318,7 +332,10 @@ if (typeof module !== "undefined") {
     getWeekendKeys,
     addOneMonthKey,
     matchesPeriod,
-    shouldShowSourcePill,
+    getEventTypes,
+    matchesEventTypes,
+    matchesSearch,
+    shouldShowFilterPill,
     resolveInitialTheme,
   };
 }

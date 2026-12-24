@@ -9,7 +9,10 @@ const {
   getWeekendKeys,
   addOneMonthKey,
   matchesPeriod,
-  shouldShowSourcePill,
+  getEventTypes,
+  matchesEventTypes,
+  matchesSearch,
+  shouldShowFilterPill,
   resolveInitialTheme,
 } = require("../site/app.js");
 
@@ -77,9 +80,57 @@ test("matchesPeriod preserves today and weekend filtering", () => {
   assert.equal(matchesPeriod({ start: "2026-12-28T20:00:00+08:00" }, "weekend", bounds), false);
 });
 
-test("shouldShowSourcePill hides unselected zero-count pills and keeps selected ones", () => {
-  assert.equal(shouldShowSourcePill(0, false), false);
-  assert.equal(shouldShowSourcePill(6, false), true);
-  assert.equal(shouldShowSourcePill(0, true), true);
-  assert.equal(shouldShowSourcePill(3, true), true);
+test("shouldShowFilterPill hides unselected zero-count pills and keeps selected ones", () => {
+  assert.equal(shouldShowFilterPill(0, false), false);
+  assert.equal(shouldShowFilterPill(6, false), true);
+  assert.equal(shouldShowFilterPill(0, true), true);
+  assert.equal(shouldShowFilterPill(3, true), true);
+});
+
+test("getEventTypes derives deduplicated sorted types dynamically from events", () => {
+  const events = [
+    { source_id: "filmhouse", event_type: "Screenings" },
+    { source_id: "projector", event_type: "Screenings" },
+    { source_id: "sso", event_type: "Concerts" },
+    { source_id: "parkrun", event_type: "Run" },
+    { source_id: "esplanade", event_type: "Talks" },
+    { source_id: "unknown", event_type: "" },
+    { source_id: "missing" },
+  ];
+  assert.deepEqual(getEventTypes(events), ["Concerts", "Run", "Screenings", "Talks"]);
+});
+
+test("matchesEventTypes allows all when empty and filters by event_type when selected", () => {
+  const concert = { event_type: "Concerts", source_id: "sso" };
+  const screening = { event_type: "Screenings", source_id: "filmhouse" };
+  const run = { event_type: "Run", source_id: "parkrun" };
+
+  assert.equal(matchesEventTypes(concert, new Set()), true);
+  assert.equal(matchesEventTypes(screening, new Set()), true);
+
+  const selected = new Set(["Concerts", "Run"]);
+  assert.equal(matchesEventTypes(concert, selected), true);
+  assert.equal(matchesEventTypes(run, selected), true);
+  assert.equal(matchesEventTypes(screening, selected), false);
+});
+
+test("matchesSearch matches title, location, description, source_name, and event_type", () => {
+  const ev = {
+    title: "Look Back",
+    location: "Filmhouse, Golden Mile Tower",
+    description: "Animated drama",
+    source_name: "Filmhouse",
+    event_type: "Screenings",
+  };
+  assert.equal(matchesSearch(ev, ""), true);
+  assert.equal(matchesSearch(ev, "screenings"), true);
+  assert.equal(matchesSearch(ev, "golden mile"), true);
+  assert.equal(matchesSearch(ev, "filmhouse"), true);
+  assert.equal(matchesSearch(ev, "concerts"), false);
+});
+
+test("index.html renders event type filter group instead of venue filter group", () => {
+  const html = fs.readFileSync(path.join(__dirname, "../site/index.html"), "utf8");
+  assert.match(html, /id="type-filters"[^>]*aria-label="Event types"/);
+  assert.doesNotMatch(html, /id="source-filters"/);
 });
