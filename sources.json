@@ -34,6 +34,7 @@
       "short_name": "Filmhouse",
       "type": "filmhouse",
       "event_type": "Screenings",
+      "window_days": 7,
       "url": "https://filmhouse.sg/films/",
       "homepage": "https://filmhouse.sg/films/",
       "location": "Filmhouse, Golden Mile Tower",
