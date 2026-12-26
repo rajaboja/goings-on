@@ -13,7 +13,9 @@
 
 button.icon-btn {
   --pico-background-color: transparent;
+  --pico-primary-hover-background: transparent;
   --pico-border-color: var(--pico-muted-border-color);
+  --pico-primary-hover-border: var(--pico-contrast);
   --pico-color: var(--pico-contrast);
   display: inline-flex;
   align-items: center;
@@ -23,33 +25,49 @@ button.icon-btn {
   padding: 0;
   margin: 0;
 }
-button.icon-btn:hover { --pico-border-color: var(--pico-contrast); }
+button.icon-btn:is(:hover, :active, :focus) {
+  color: var(--pico-contrast);
+  background-color: transparent;
+  --pico-border-color: var(--pico-contrast);
+}
 
 .toolbar-row, .tabs, .pills { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+.tabs { gap: 1.25rem; }
 .toolbar-row { justify-content: space-between; margin-bottom: 0.75rem; }
 .toolbar-row input[type="search"] { width: 260px; margin: 0; }
 
 button.tab {
   --pico-background-color: transparent;
+  --pico-primary-hover-background: transparent;
   --pico-border-color: transparent;
+  --pico-primary-hover-border: transparent;
   --pico-color: var(--pico-muted-color);
+  background-color: transparent;
   border-width: 0 0 2px 0;
   border-radius: 0;
   box-shadow: none;
   padding: 0.3rem 0.1rem;
-  margin: 0 0.75rem 0 0;
+  margin: 0;
   width: auto;
+  white-space: nowrap;
 }
-button.tab:hover { --pico-color: var(--pico-contrast); }
+button.tab:is(:hover, :active, :focus) {
+  color: var(--pico-contrast);
+  background-color: transparent;
+}
 button.tab[aria-pressed="true"] {
   --pico-color: var(--pico-contrast);
   font-weight: 700;
   border-bottom-color: var(--pico-contrast);
 }
+button.tab:focus:not(:focus-visible),
+button.icon-btn:focus:not(:focus-visible) {
+  box-shadow: none;
+}
 
 .pill { width: auto; margin: 0; padding: 0.25rem 0.65rem; font-size: 0.85rem; }
 
-.card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 1.75rem; }
+.card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: 2rem 1.75rem; }
 
 .card {
   all: unset;
@@ -67,7 +85,12 @@ button.tab[aria-pressed="true"] {
 .card-location { color: var(--pico-muted-color); }
 
 #event-modal header h3 { margin: 0; }
-.modal-description { white-space: pre-line; max-height: 280px; overflow-y: auto; }
+.modal-description { white-space: pre-line; }
 
 @media (max-width: 900px) { .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 600px) { .card-grid { grid-template-columns: 1fr; } .toolbar-row input[type="search"] { width: 100%; } }
+@media (max-width: 600px) {
+  .card-grid { grid-template-columns: 1fr; }
+  .toolbar-row input[type="search"] { width: 100%; }
+  .tabs { gap: 0.75rem; }
+  button.tab { font-size: 0.92rem; }
+}

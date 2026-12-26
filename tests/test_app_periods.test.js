@@ -244,3 +244,25 @@ test("style.css removes unused card-label rule", () => {
   const css = fs.readFileSync(path.join(__dirname, "../site/style.css"), "utf8");
   assert.doesNotMatch(css, /\.card-label\b/);
 });
+
+test("style.css aligns grid cards to the top of each row", () => {
+  const css = fs.readFileSync(path.join(__dirname, "../site/style.css"), "utf8");
+  assert.match(css, /\.card-grid\s*\{[^}]*align-items:\s*start/);
+});
+
+test("style.css keeps tab and icon button backgrounds transparent and contrast text on hover and focus", () => {
+  const css = fs.readFileSync(path.join(__dirname, "../site/style.css"), "utf8");
+  assert.match(css, /button\.icon-btn\s*\{[^}]*--pico-primary-hover-background:\s*transparent/);
+  assert.match(css, /button\.tab\s*\{[^}]*--pico-primary-hover-background:\s*transparent/);
+  assert.match(css, /button\.icon-btn:is\(:hover,\s*:active,\s*:focus\)\s*\{[^}]*color:\s*var\(--pico-contrast\)/);
+});
+
+test("style.css relies on flex gap instead of extra right margin on tabs", () => {
+  const css = fs.readFileSync(path.join(__dirname, "../site/style.css"), "utf8");
+  assert.match(css, /button\.tab\s*\{[^}]*margin:\s*0;/);
+});
+
+test("style.css avoids cramped max-height clipping on modal description", () => {
+  const css = fs.readFileSync(path.join(__dirname, "../site/style.css"), "utf8");
+  assert.doesNotMatch(css, /\.modal-description\s*\{[^}]*max-height:\s*280px/);
+});
