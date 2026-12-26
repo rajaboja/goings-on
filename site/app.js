@@ -118,7 +118,6 @@ function initThemeToggle() {
 
 function openModal(ev) {
   const modal = document.getElementById("event-modal");
-  document.getElementById("modal-source").textContent = ev.source_name;
   document.getElementById("modal-title").textContent = ev.title;
   document.getElementById("modal-when").textContent = `${formatFullTime(ev)} SGT`;
 
@@ -143,6 +142,32 @@ function openModal(ev) {
   }
 
   modal.showModal();
+}
+
+function createEventCard(ev, onOpen) {
+  const card = document.createElement("button");
+  card.type = "button";
+  card.className = "card";
+  card.addEventListener("click", () => onOpen(ev));
+
+  const title = document.createElement("h3");
+  title.className = "card-title";
+  title.textContent = ev.title;
+
+  const date = document.createElement("p");
+  date.className = "card-date";
+  date.textContent = formatFullTime(ev);
+
+  card.append(title, date);
+
+  if (ev.location) {
+    const loc = document.createElement("small");
+    loc.className = "card-location";
+    loc.textContent = ev.location;
+    card.appendChild(loc);
+  }
+
+  return card;
 }
 
 async function init() {
@@ -255,33 +280,7 @@ async function init() {
     grid.className = "card-grid";
 
     for (const ev of visible) {
-      const card = document.createElement("button");
-      card.type = "button";
-      card.className = "card";
-      card.addEventListener("click", () => openModal(ev));
-
-      const label = document.createElement("kbd");
-      label.className = "card-label";
-      label.textContent = ev.source_short_name || ev.source_name;
-
-      const title = document.createElement("h3");
-      title.className = "card-title";
-      title.textContent = ev.title;
-
-      const date = document.createElement("p");
-      date.className = "card-date";
-      date.textContent = formatFullTime(ev);
-
-      card.append(label, title, date);
-
-      if (ev.location) {
-        const loc = document.createElement("small");
-        loc.className = "card-location";
-        loc.textContent = ev.location;
-        card.appendChild(loc);
-      }
-
-      grid.appendChild(card);
+      grid.appendChild(createEventCard(ev, openModal));
     }
 
     listEl.appendChild(grid);
@@ -337,5 +336,7 @@ if (typeof module !== "undefined") {
     matchesSearch,
     shouldShowFilterPill,
     resolveInitialTheme,
+    createEventCard,
+    openModal,
   };
 }

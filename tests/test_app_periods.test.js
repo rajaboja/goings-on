@@ -14,6 +14,8 @@ const {
   matchesSearch,
   shouldShowFilterPill,
   resolveInitialTheme,
+  createEventCard,
+  openModal,
 } = require("../site/app.js");
 
 test("default theme is light in both app.js and index.html", () => {
@@ -133,4 +135,112 @@ test("index.html renders event type filter group instead of venue filter group",
   const html = fs.readFileSync(path.join(__dirname, "../site/index.html"), "utf8");
   assert.match(html, /id="type-filters"[^>]*aria-label="Event types"/);
   assert.doesNotMatch(html, /id="source-filters"/);
+});
+
+test("modal omits source badge and places title in modal header", () => {
+  const html = fs.readFileSync(path.join(__dirname, "../site/index.html"), "utf8");
+  assert.doesNotMatch(html, /id="modal-source"/);
+  assert.doesNotMatch(html, /<kbd\b/);
+  assert.match(html, /<dialog id="event-modal">[\s\S]*<header>[\s\S]*id="modal-title"[\s\S]*<\/header>/);
+});
+
+test("createEventCard renders title, date, and location without a source badge", () => {
+  const makeEl = (tag) => ({
+    tagName: tag.toUpperCase(),
+    className: "",
+    textContent: "",
+    children: [],
+    listeners: {},
+    append(...nodes) {
+      this.children.push(...nodes);
+    },
+    appendChild(node) {
+      this.children.push(node);
+      return node;
+    },
+    addEventListener(type, fn) {
+      this.listeners[type] = fn;
+    },
+  });
+
+  const prevDoc = global.document;
+  global.document = { createElement: makeEl };
+  try {
+    let clicked = null;
+    const ev = {
+      title: "Sibelius Violin Concerto",
+      start: "2027-01-08T19:30:00+08:00",
+      end: "2027-01-08T21:30:00+08:00",
+      location: "Esplanade Concert Hall",
+      source_name: "Singapore Symphony Orchestra",
+      source_short_name: "SSO",
+    };
+
+    const card = createEventCard(ev, (selected) => {
+      clicked = selected;
+    });
+
+    assert.deepEqual(
+      card.children.map((c) => [c.tagName, c.className]),
+      [
+        ["H3", "card-title"],
+        ["P", "card-date"],
+        ["SMALL", "card-location"],
+      ]
+    );
+    assert.equal(card.children[0].textContent, "Sibelius Violin Concerto");
+    assert.equal(card.children[2].textContent, "Esplanade Concert Hall");
+    card.listeners.click();
+    assert.equal(clicked, ev);
+  } finally {
+    global.document = prevDoc;
+  }
+});
+
+test("openModal populates event details without requiring modal-source", () => {
+  let shown = false;
+  const elements = {
+    "event-modal": {
+      showModal() {
+        shown = true;
+      },
+    },
+    "modal-title": { textContent: "" },
+    "modal-when": { textContent: "" },
+    "modal-location-row": { hidden: false },
+    "modal-location": { textContent: "" },
+    "modal-description": { textContent: "", hidden: false },
+    "modal-link": { href: "", hidden: false },
+  };
+
+  const prevDoc = global.document;
+  global.document = {
+    getElementById(id) {
+      return elements[id] || null;
+    },
+  };
+  try {
+    openModal({
+      title: "Fjord",
+      start: "2026-12-24T16:30:00+08:00",
+      end: "2026-12-24T18:56:00+08:00",
+      location: "Filmhouse, Golden Mile Tower",
+      description: "Drama",
+      url: "https://filmhouse.sg/book/1",
+      source_name: "Filmhouse",
+    });
+
+    assert.equal(shown, true);
+    assert.equal(elements["modal-title"].textContent, "Fjord");
+    assert.equal(elements["modal-location"].textContent, "Filmhouse, Golden Mile Tower");
+    assert.equal(elements["modal-description"].textContent, "Drama");
+    assert.equal(elements["modal-link"].href, "https://filmhouse.sg/book/1");
+  } finally {
+    global.document = prevDoc;
+  }
+});
+
+test("style.css removes unused card-label rule", () => {
+  const css = fs.readFileSync(path.join(__dirname, "../site/style.css"), "utf8");
+  assert.doesNotMatch(css, /\.card-label\b/);
 });

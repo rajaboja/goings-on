@@ -62,11 +62,11 @@ button.tab[aria-pressed="true"] {
   cursor: pointer;
 }
 .card:hover .card-title { text-decoration: underline; text-underline-offset: 3px; }
-.card-label { display: inline-block; margin-bottom: 0.5rem; font-size: 0.72rem; text-transform: uppercase; }
 .card-title { margin: 0 0 0.35rem; font-size: 1.08rem; line-height: 1.3; text-wrap: balance; color: var(--pico-contrast); }
 .card-date { margin: 0 0 0.15rem; font-size: 0.86rem; font-weight: 600; color: var(--pico-contrast); }
 .card-location { color: var(--pico-muted-color); }
 
+#event-modal header h3 { margin: 0; }
 .modal-description { white-space: pre-line; max-height: 280px; overflow-y: auto; }
 
 @media (max-width: 900px) { .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
